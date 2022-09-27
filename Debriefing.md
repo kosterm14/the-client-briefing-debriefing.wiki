@@ -5,14 +5,15 @@ Opdrachtgever: Justus Sturkenboom & Charley Muhren <br>
 Versie 1.0
 
 # 1. Contactgegevens
-## Contactpersonen:<br>
+Contactpersonen:<br>
 * Justus Sturkenboom <br>
 j.p.sturkenboom@hva.nl
 * Charley Muhren <br>
 c.j.muhren@hva.nl <br>
-## Datum Aanvraag <br>
-26 September 2022
-## Datum Oplevering <br>
+
+Datum Aanvraag:
+26 September 2022 <br>
+Datum Oplevering:
 14 Oktober 2022
 
 # 2. Achtergrondinformatie
